@@ -11,10 +11,7 @@ A pure SwiftUI masonry grid for iOS and macOS. Give `LazyFallsView` a collection
 
 | Drag to reorder | Scroll at the edge | Inspect lazy loading |
 | :---: | :---: | :---: |
-| [![Card 2 lifts and swaps places with card 3](Docs/Media/reorder.gif)](Docs/Media/FallsLayout.mp4) | [![Card 17 stays under the finger while the grid scrolls](Docs/Media/edge-scroll.gif)](Docs/Media/FallsLayout.mp4) | [<img src="Docs/Media/settings.png" width="244" alt="Demo settings with visible, preloaded and mounted card counts">](Docs/Media/settings.png) |
-
-**[Watch the demo video · MP4 · 29 seconds](Docs/Media/FallsLayout.mp4)**  
-00:00 Long press and drag · 00:11 Edit and delete · 00:17 Scroll down and back up while dragging
+| [![A card lifts from the center of the grid and moves across columns](Docs/Media/reorder.gif)](Docs/Media/FallsLayout.mp4) | [![Card 17 stays under the finger while the grid scrolls](Docs/Media/edge-scroll.gif)](Docs/Media/FallsLayout.mp4) | [<img src="Docs/Media/settings.png" width="244" alt="Demo settings with visible, preloaded and mounted card counts">](Docs/Media/settings.png) |
 
 [Installation](#installation) · [Quick start](#quick-start) · [Reordering](#reordering) · [Configuration](#configuration) · [Lazy loading and state](#lazy-loading-and-state) · [Run the demo](#run-the-demo)
 

@@ -11,10 +11,7 @@
 
 | 拖动排序 | 边缘自动滚动 | 懒加载实时统计 |
 | :---: | :---: | :---: |
-| [![2 号卡片浮起，与 3 号卡片交换位置](Docs/Media/reorder.gif)](Docs/Media/FallsLayout.mp4) | [![拖住 17 号卡片靠近下边缘，瀑布流自动滚动](Docs/Media/edge-scroll.gif)](Docs/Media/FallsLayout.mp4) | [<img src="Docs/Media/settings.png" width="244" alt="设置面板显示当前可见、预加载和实际挂载的卡片数量">](Docs/Media/settings.png) |
-
-**[观看完整演示视频 · MP4 · 约 29 秒](Docs/Media/FallsLayout.mp4)**  
-00:00 长按浮起与拖动 · 00:11 编辑与删除 · 00:17 拖动时向下和向上自动滚动
+| [![长按瀑布流中间的卡片，跨列拖动排序](Docs/Media/reorder.gif)](Docs/Media/FallsLayout.mp4) | [![拖住 17 号卡片靠近下边缘，瀑布流自动滚动](Docs/Media/edge-scroll.gif)](Docs/Media/FallsLayout.mp4) | [<img src="Docs/Media/settings.png" width="244" alt="设置面板显示当前可见、预加载和实际挂载的卡片数量">](Docs/Media/settings.png) |
 
 [安装](#安装) · [快速开始](#快速开始) · [拖动排序](#拖动排序) · [配置项](#配置项) · [懒加载与状态复用](#懒加载与状态复用) · [运行示例](#运行示例)
 
