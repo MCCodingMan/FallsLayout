@@ -182,14 +182,3 @@ The demo starts with five columns and 10,000 colored cards. Heights are randomly
 3. Tap **编辑** (Edit) to drag directly or delete with **×**. Tap **完成** (Done) to return to long-press sorting. Relaunching resets the sample data.
 
 [Demo source](FallsLayoutDemo/FallsLayoutDemo.swift) · [Demo notes in Chinese](FallsLayoutDemo/README.md)
-
-### Regression checks
-
-Run from the repository root on macOS with Xcode and Python 3. The first check exercises placement, incremental updates and drag targets. The second hosts SwiftUI views to check mounting, measurement and state.
-
-```sh
-python3 Scripts/check_layout.py
-workdir="$(mktemp -d)"
-xcrun swiftc -parse-as-library Sources/FallsLayout/*.swift Scripts/check_viewport.swift -o "$workdir/check_viewport"
-"$workdir/check_viewport"
-```

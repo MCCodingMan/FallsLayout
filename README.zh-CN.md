@@ -182,14 +182,3 @@ Demo 默认用五列展示 10,000 张纯色卡片。每次启动时随机生成 
 3. 点击右上角**编辑**，可直接拖动或点击 **×** 删除。点击**完成**恢复长按排序。重新启动会重置示例数据。
 
 [查看 Demo 源码](FallsLayoutDemo/FallsLayoutDemo.swift) · [查看 Demo 实现说明](FallsLayoutDemo/README.md)
-
-### 回归验证
-
-在已安装 Xcode 和 Python 3 的 macOS 上，从仓库根目录运行以下命令。第一项检查布局、增量更新和拖动落点。第二项实际挂载 SwiftUI 视图，检查懒加载、测高和状态保留。
-
-```sh
-python3 Scripts/check_layout.py
-workdir="$(mktemp -d)"
-xcrun swiftc -parse-as-library Sources/FallsLayout/*.swift Scripts/check_viewport.swift -o "$workdir/check_viewport"
-"$workdir/check_viewport"
-```
