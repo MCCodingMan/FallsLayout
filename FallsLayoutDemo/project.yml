@@ -1,0 +1,21 @@
+name: FallsLayoutDemo
+options:
+  deploymentTarget:
+    iOS: 16.0
+targets:
+  FallsLayoutDemo:
+    type: application
+    platform: iOS
+    sources: [.]
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.FallsLayoutDemo
+      SWIFT_VERSION: 5.9
+    dependencies:
+      - package: FallsLayout
+packages:
+  FallsLayout:
+    path: ..
